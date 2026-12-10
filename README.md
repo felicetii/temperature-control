@@ -10,6 +10,12 @@ Demonstrar como uma necessidade operacional pode ser traduzida em requisitos e e
 
 A proposta busca reduzir oportunidades de esquecimento de registros, facilitar a identificação de tendências e tornar o histórico mais acessível. Esses são benefícios esperados da solução; uma avaliação de impacto dependeria de um piloto com dados e processos reais.
 
+## 📸 Demonstração
+
+Confira abaixo uma prévia do dashboard do Temperature Control.
+
+![Dashboard do Temperature Control](screenshots/dashboard.png)
+
 ## Funcionalidades
 
 - Painel inicial com indicadores de equipamentos, registros, pendências e alertas.
