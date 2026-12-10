@@ -1,5 +1,7 @@
 # Temperature Control
 
+![Testes automatizados](https://github.com/felicetii/temperature-control/actions/workflows/main.yml/badge.svg)
+
 Sistema independente de monitoramento de temperaturas, cartas-controle e rastreabilidade, desenvolvido como projeto de portfólio em Python.
 
 A aplicação reúne fluxos funcionais, banco de dados local, indicadores, gráficos e regras de acompanhamento. A versão atual utiliza uma base de demonstração e foi estruturada para evoluir com novas integrações.
